@@ -1348,8 +1348,6 @@ body.dark-theme {
 
 body.dark-theme,
 body.dark-theme p,
-body.dark-theme span,
-body.dark-theme strong,
 body.dark-theme h1,
 body.dark-theme h2,
 body.dark-theme h3,
@@ -1466,6 +1464,35 @@ body.dark-theme .viewer-pill-soft {
 
 body.dark-theme .viewer-stage {
   background: #111;
+}
+
+body.dark-theme #v-desc {
+  color: #ffffff;
+}
+
+body.dark-theme .projects-contact {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+body.dark-theme .projects-contact-title {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+body.dark-theme .projects-contact-btn {
+  background: #1b1b1b;
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+body.dark-theme .projects-contact-btn:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+  background: #242424;
+}
+
+body.dark-theme .projects-contact-btn.is-whatsapp i,
+body.dark-theme .projects-contact-btn.is-mail i {
+  color: #ffffff;
 }
 
 @media (prefers-reduced-motion: reduce) {
