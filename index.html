@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ROM SAS</title>
+    <meta
+      name="description"
+      content="Estudio de arquitectura contemporánea: proyectos residenciales, comerciales y urbanos con enfoque funcional y sensible." 
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- INTRO -->
+    <div id="intro" aria-hidden="true">
+      <p id="typewriter" aria-live="polite">ROM SAS</p>
+    </div>
+
+    <!-- NAV -->
+    <header class="header">
+      <div class="nav">
+        <span class="brand">ROM SAS</span>
+        <button class="nav-hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links" id="nav-links">
+          <a href="#proyectos">Proyectos</a>
+          <a href="#contacto">Contacto</a>
+          <label for="theme-toggle" class="theme" aria-label="Cambiar tema">
+            <span class="theme__toggle-wrap">
+              <input
+                id="theme-toggle"
+                class="theme__toggle"
+                type="checkbox"
+                role="switch"
+                aria-checked="false"
+                name="theme"
+                value="dark"
+                aria-label="Activar tema oscuro"
+              />
+              <span class="theme__fill"></span>
+              <span class="theme__icon" aria-hidden="true">
+                <span class="theme__icon-part"></span>
+                <span class="theme__icon-part"></span>
+                <span class="theme__icon-part"></span>
+                <span class="theme__icon-part"></span>
+                <span class="theme__icon-part"></span>
+                <span class="theme__icon-part"></span>
+                <span class="theme__icon-part"></span>
+                <span class="theme__icon-part"></span>
+                <span class="theme__icon-part"></span>
+              </span>
+            </span>
+          </label>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <h1 class="fade">Arquitectura que respira<br />precisión.</h1>
+        <p class="fade delay-1">
+          Diseño contemporáneo enfocado en funcionalidad y experiencia.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="projects">
+      <div class="section-head fade">
+        <p class="eyebrow">Selección</p>
+        <h2>Proyectos destacados</h2>
+      </div>
+
+      <div class="toolbar fade">
+        <div id="filters" class="filters" aria-label="Filtros por tipología"></div>
+        <div class="toolbar-actions">
+          <label class="search-box" for="search-projects">
+            <i class="bi bi-search"></i>
+            <input
+              id="search-projects"
+              type="search"
+              placeholder="Buscar por proyecto, ciudad o cliente"
+              aria-label="Buscar proyectos"
+            />
+          </label>
+
+          <label class="sort-box" for="sort-projects">
+            <i class="bi bi-sort-down"></i>
+            <select id="sort-projects" aria-label="Ordenar proyectos">
+              <option value="year-desc">Más recientes</option>
+              <option value="year-asc">Más antiguos</option>
+              <option value="title-asc">Nombre A-Z</option>
+              <option value="area-desc">Mayor área</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="grid" id="grid"></div>
+
+      <div class="projects-contact fade" aria-label="Canales de contacto y redes sociales">
+        <p class="projects-contact-title">¿Te gustó lo que viste? Contáctanos o búscanos en redes</p>
+        <div class="projects-contact-actions">
+          <a
+            class="projects-contact-btn is-whatsapp"
+            href="https://wa.me/573001234567"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Escribir por WhatsApp"
+          >
+            <i class="bi bi-whatsapp" aria-hidden="true"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a
+            class="projects-contact-btn is-mail"
+            href="mailto:contacto@romsas.com"
+            aria-label="Enviar correo"
+          >
+            <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+            <span>Correo</span>
+          </a>
+          <a
+            class="projects-contact-btn"
+            href="https://www.instagram.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ir a Instagram"
+          >
+            <i class="bi bi-instagram" aria-hidden="true"></i>
+            <span>Instagram</span>
+          </a>
+          <a
+            class="projects-contact-btn"
+            href="https://www.linkedin.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ir a LinkedIn"
+          >
+            <i class="bi bi-linkedin" aria-hidden="true"></i>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEWER -->
+    <dialog id="viewer" aria-hidden="true" aria-labelledby="v-title">
+      <div class="viewer-content" tabindex="-1">
+        <aside class="viewer-left" aria-label="Información principal del proyecto">
+          <p class="viewer-kicker">Ficha del proyecto</p>
+          <h2 id="v-title">Proyecto</h2>
+          <p id="v-location" class="viewer-location"></p>
+          <div class="viewer-pills">
+            <span id="v-typology-pill" class="viewer-pill"></span>
+            <span id="v-status-pill" class="viewer-pill viewer-pill-soft"></span>
+          </div>
+          <div id="v-meta" class="meta"></div>
+
+          <div class="viewer-contact">
+            <a id="v-wpp" target="_blank" aria-label="Contactar por WhatsApp" title="WhatsApp">
+              <span class="contact-icon"><i class="bi bi-whatsapp"></i></span>
+            </a>
+            <a id="v-mail" aria-label="Contactar por Email" title="Email">
+              <span class="contact-icon"><i class="bi bi-envelope-fill"></i></span>
+            </a>
+          </div>
+        </aside>
+
+        <div class="viewer-center">
+          <figure class="viewer-stage">
+            <img id="v-img" alt="Proyecto arquitectónico" />
+            <figcaption class="viewer-caption">
+              <strong id="v-caption-title"></strong>
+              <span id="v-caption-meta"></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <aside class="viewer-right" aria-label="Descripción y detalles del proyecto">
+          <div class="detail-card detail-card-highlight">
+            <p id="v-desc"></p>
+          </div>
+
+          <div class="block detail-card">
+            <h4>Concepto</h4>
+            <p id="v-concept"></p>
+          </div>
+
+          <div class="block detail-card">
+            <h4>Materiales</h4>
+            <ul id="v-materials"></ul>
+          </div>
+
+          <div class="block detail-card">
+            <h4>Servicios</h4>
+            <ul id="v-services"></ul>
+          </div>
+
+          <div class="block detail-card">
+            <h4>Información ampliada</h4>
+            <ul id="v-extra"></ul>
+          </div>
+
+          <div class="block detail-card">
+            <h4>Estrategias sostenibles</h4>
+            <ul id="v-sustainability"></ul>
+          </div>
+        </aside>
+
+        <button class="close-btn" type="button" aria-label="Cerrar visor">&times;</button>
+      </div>
+    </dialog>
+
+    <footer id="contacto" class="footer">
+      <p>ROM SAS · Arquitectura contemporánea</p>
+      <p>
+        <a href="mailto:contacto@romsas.com">contacto@romsas.com</a>
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

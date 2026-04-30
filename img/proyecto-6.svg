@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-label="Centro Comunitario El Valle">
+  <rect width="1400" height="1000" fill="#e7dfd3"/>
+  <rect x="120" y="380" width="1160" height="380" fill="#b59c7e"/>
+  <rect x="220" y="450" width="960" height="240" fill="#f4eee6"/>
+  <text x="70" y="930" font-family="Inter, Arial" font-size="52" fill="#4a3a2a">Centro Comunitario El Valle</text>
+</svg>

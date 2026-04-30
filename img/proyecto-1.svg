@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-label="Casa Minimalista">
+  <rect width="1400" height="1000" fill="#d9e2ec"/>
+  <rect x="180" y="280" width="1040" height="500" fill="#a3b3c5"/>
+  <rect x="260" y="360" width="420" height="320" fill="#f2f4f7"/>
+  <rect x="720" y="360" width="420" height="320" fill="#6e8097"/>
+  <text x="70" y="930" font-family="Inter, Arial" font-size="64" fill="#2a3442">Casa Minimalista</text>
+</svg>

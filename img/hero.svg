@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Fondo hero arquitectura">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dfe5ef"/>
+      <stop offset="100%" stop-color="#bfc9d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g fill="#95a3b8" opacity="0.55">
+    <rect x="110" y="300" width="260" height="420"/>
+    <rect x="390" y="220" width="340" height="500"/>
+    <rect x="760" y="260" width="300" height="460"/>
+    <rect x="1090" y="180" width="380" height="540"/>
+  </g>
+  <text x="80" y="840" font-family="Inter, Arial, sans-serif" font-size="46" fill="#2b3445" opacity="0.65">ROM SAS · Arquitectura</text>
+</svg>

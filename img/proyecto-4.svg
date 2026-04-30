@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-label="Torre Corporativa Norte">
+  <rect width="1400" height="1000" fill="#dce8ec"/>
+  <rect x="560" y="120" width="280" height="700" fill="#6f8790"/>
+  <rect x="610" y="200" width="180" height="620" fill="#b6cad0"/>
+  <rect x="260" y="540" width="900" height="280" fill="#93a8af"/>
+  <text x="70" y="930" font-family="Inter, Arial" font-size="56" fill="#24373c">Torre Corporativa Norte</text>
+</svg>

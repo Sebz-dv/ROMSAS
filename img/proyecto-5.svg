@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-label="Hotel Costa Serena">
+  <rect width="1400" height="1000" fill="#d8edf2"/>
+  <rect x="0" y="640" width="1400" height="360" fill="#7fbcd0"/>
+  <rect x="180" y="300" width="1040" height="380" fill="#9db9c8"/>
+  <rect x="250" y="360" width="900" height="260" fill="#ecf4f7"/>
+  <text x="70" y="930" font-family="Inter, Arial" font-size="60" fill="#25424e">Hotel Costa Serena</text>
+</svg>

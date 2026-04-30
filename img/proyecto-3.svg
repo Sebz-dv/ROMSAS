@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-label="Pabellón Cultural">
+  <rect width="1400" height="1000" fill="#e1e8d7"/>
+  <rect x="150" y="360" width="1100" height="380" rx="24" fill="#91a987"/>
+  <rect x="250" y="430" width="900" height="240" rx="20" fill="#f2f5ef"/>
+  <text x="70" y="930" font-family="Inter, Arial" font-size="64" fill="#2d3b2a">Pabellón Cultural</text>
+</svg>
